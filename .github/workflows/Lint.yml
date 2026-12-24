@@ -26,7 +26,7 @@ jobs:
                   version: "1"
             - uses: julia-actions/cache@9353db09a0f2bbbdec6f41791918c75d37391b36
             - name: Prek
-              uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2
+              uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87
               with:
                   cache: false
                   extra-args: "--all-files --skip no-commit-to-branch"
